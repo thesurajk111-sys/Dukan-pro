@@ -1,0 +1,15 @@
+DUKAN PRO APK - MOBILE ONLY BUILD GUIDE
+
+1) Android Chrome madhun https://github.com open kara ani account create/login kara.
+2) New repository kara. Name: DukanPro, Public kiwa Private (tumchi choice), README optional.
+3) Repository madhye Add file > Upload files nivda.
+4) ZIP mobile madhye extract kara. ZIP madhil sagle project files/folders (app, .github, build.gradle, settings.gradle, gradle.properties, README.txt) repository root la upload kara.
+5) Commit changes kara. Main branch var push zalyavar Actions tab madhye Build Dukan Pro APK workflow suru hoil.
+6) Build successful zalyavar workflow run open kara > Artifacts > Dukan-Pro-APK download kara.
+7) Artifact ZIP extract kara. app-debug.apk var tap kara. Android permission vicharel tar Settings madhun 'Install unknown apps' allow karun install kara. Install zalyavar parat permission off karu shakta.
+
+NOTES:
+- APK is a debug APK for personal testing, not a Play Store release-signed APK.
+- The app stores data locally on that Android device. Keep regular JSON backups.
+- Staff username/password inside local HTML are not secure server authentication.
+- Test barcode camera, backup restore, bill sharing/printing on your phone.
